@@ -1,12 +1,8 @@
 {
-  "total": 1828,
-  "updateHuman": " Fri, 25 Dec 2026 19:38:00 GMT  ",
-  "update": "1798227480",
+  "total": 1827,
+  "updateHuman": " Mon, 28 Dec 2026 17:38:00 GMT  ",
+  "update": "1798479480",
   "entries": {
-    "cc1a391fa2d595cd36f20144f03666c": {
-      "status": "REVOKED",
-      "reason": "KEY_COMPROMISE"
-    },
     "6681152659205225093": {
       "status": "REVOKED",
       "reason": "KEY_COMPROMISE"
